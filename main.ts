@@ -43,7 +43,7 @@ const CREATE_VIRTUAL_SOL = 30;
 const RUNNER = {
   minMultiple: 6,
   maxMultiple: 12,
-  stakeSol: 0.75,
+  stakeSol: 0.4,
   stopRatio: 0.75,
   trailArm: 1.1,
   trailKeep: 0.65,
