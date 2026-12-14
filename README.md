@@ -18,7 +18,7 @@ where the ~1.25%-per-side curve fees stop mattering.
 
 - **Runner sleeve**: enter at 6-12x, near the recent high, with fresh
   net buy flow (>=0.5 SOL per 100 slots) from >=5 distinct buyers, age
-  >=200 slots. Stake up to 0.55 SOL. Exit on a -25% stop, a 35%
+  >=200 slots. Stake up to 0.3 SOL. Exit on a -25% stop, a 35%
   trailing stop armed at +10%, or a hard 150-slot hold cap.
 - **Breadth sleeve**: the 2-6x band at 0.015 SOL with quicker exits
   (-15% stop, 20% trail, 100-slot cap). A breadth coin crossing 6x is

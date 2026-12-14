@@ -15,7 +15,7 @@
 // Three sleeves share one exit discipline (pre-committed stop, trailing
 // stop, hard hold cap in slots -- the cap limits time at risk before the
 // sudden bundle dump no stop can catch):
-//   runner:  6-12x, up to 0.55 SOL, -25% stop, 35% trail armed at +10%,
+//   runner:  6-12x, up to 0.3 SOL, -25% stop, 35% trail armed at +10%,
 //            150-slot hold cap, at most 3 at once.
 //   breadth: 2-6x, 0.015 SOL, -15% stop, 20% trail, 100-slot cap.
 //            A breadth coin crossing into runner territory is topped up
@@ -43,7 +43,7 @@ const CREATE_VIRTUAL_SOL = 30;
 const RUNNER = {
   minMultiple: 6,
   maxMultiple: 12,
-  stakeSol: 0.4,
+  stakeSol: 0.3,
   stopRatio: 0.75,
   trailArm: 1.1,
   trailKeep: 0.65,
